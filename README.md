@@ -10,4 +10,4 @@ If you installed the launcher from this page or the website, it updates itself.
 
 ## Help
 
-For help with SS Game Launcher, visit [Sentient Solutions support](https://sentientsolutions.dev/support/).\n
+For help with SS Game Launcher, visit [Sentient Solutions support](https://sentientsolutions.dev/support/).
